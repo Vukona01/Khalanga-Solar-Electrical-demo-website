@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get a Quote | Khalanga Solar Electrical</title>
+  <meta name="description" content="Solar installations, backup power and maintenance for homes, businesses and institutions in Kempton Park, Gauteng.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="topbar">
+    <span>Mon–Fri 8:00–17:00 · Sat 8:00–13:00</span>
+    <a href="tel:+27848996047">+27 84 899 6047</a>
+  </div>
+
+  <header class="header">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><circle cx="20" cy="20" r="8" fill="#F5A300"/><g stroke="#F5A300" stroke-width="3" stroke-linecap="round"><path d="M20 3v5M20 32v5M3 20h5M32 20h5M8 8l3.5 3.5M28.5 28.5L32 32M8 32l3.5-3.5M28.5 11.5L32 8"/></g></svg>
+      <span>Khalanga<small>Solar Electrical</small></span>
+    </a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="quote.html" class="nav-cta active">Get a quote</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section>      <div class="page-head"><div class="wrap"><h1>Contact us</h1><p>Tell us what you need and we’ll come back with a quote.</p></div></div>
+      <div class="wrap split">
+        <form id="quote" novalidate>
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+          <label>Service
+            <select name="service"><option>Solar panel installation</option><option>Backup solar / generator</option><option>Panel maintenance</option></select>
+          </label>
+          <label>Property type
+            <select name="type"><option>House</option><option>Flat</option><option>Office</option><option>School</option><option>Hospital</option></select>
+          </label>
+          <label>Message<textarea name="msg" rows="4"></textarea></label>
+          <button class="btn" type="submit">Send via WhatsApp</button>
+          <p class="err" role="alert" hidden>Enter your name and phone number.</p>
+        </form>
+        <aside class="info">
+          <h2>Visit or call</h2>
+          <p><b>Address</b><br>31 Albatross St, Rhodesfield,<br>Kempton Park, 1619<br><small>Also associated with 75 Pretoria Rd</small></p>
+          <p><b>Phone / WhatsApp</b><br><a href="tel:+27848996047">+27 84 899 6047</a><br><a href="tel:+270628900635">062 890 0635</a></p>
+          <p><b>Hours</b></p>
+          <table class="hours"><tr><td>Monday–Friday</td><td>8:00 – 17:00</td></tr><tr><td>Saturday</td><td>8:00 – 13:00</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table>
+          <p id="open-now" class="open"></p>
+          <iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=31+Albatross+St,+Rhodesfield,+Kempton+Park,+1619&output=embed"></iframe>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot-in">
+      <div><b>Khalanga Solar Electrical</b><br>Khalanga Group · Kempton Park, Gauteng</div>
+      <div>31 Albatross St, Rhodesfield, 1619<br><a href="tel:+27848996047">+27 84 899 6047</a></div>
+      <div><a href="https://www.facebook.com/share/14xLxfszPWU/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a> · <a href="https://wa.me/27848996047" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+    <p class="copy">© <span id="yr"></span> Khalanga Solar Electrical. Demo website.</p>
+  </footer>
+
+  <a class="wa" href="https://wa.me/27848996047" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+  <script src="js/main.js"></script>
+</body>
+</html>
